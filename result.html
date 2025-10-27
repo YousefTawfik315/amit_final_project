@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h2>Prediction Result</h2>
+    <p><strong>Class:</strong> {{ predicted_class }}</p>
+    <p><strong>Message:</strong> {{ message }}</p>
+    <img src="{{ url_for('uploaded_file', filename=filename) }}" alt="Uploaded Image" width="200px">
+
+    <br><br>
+    <a href="/">🔙 Back to Upload</a>
+</body>
+</html>
